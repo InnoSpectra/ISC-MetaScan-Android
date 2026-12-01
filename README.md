@@ -2,8 +2,6 @@
 
 InnoSpectra Corp.　Version 1.0 ｜ Effective Date：2018-01-01 
 
-## I. English Version (Governing Version)
-
 ### Important Notice
 
 Please read this End User License Agreement (the "Agreement") carefully before installing or using the Software. By installing, copying, or using the Software, you acknowledge that you have read, understood, and agree to be bound by this Agreement. If you do not agree to any term of this Agreement, do not install or use the Software, and delete it immediately.
